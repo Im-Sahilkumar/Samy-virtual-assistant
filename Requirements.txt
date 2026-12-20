@@ -1,0 +1,8 @@
+PyQt6
+python-dotenv
+pyttsx3
+SpeechRecognition
+sounddevice
+opencv-python
+numpy
+google-genai
