@@ -107,7 +107,7 @@ class SamyWidget(QWidget):
 
         self.timer = QTimer(self)
         self.timer.timeout.connect(self._tick)
-        self.timer.start(16)  # ~60 FPS
+        self.timer.start(16)  # ~120 FPS
 
         self.auto_timer = QTimer(self)
         self.auto_timer.timeout.connect(self._auto_reaction)
